@@ -1,0 +1,5 @@
+key,key_display_name,count,source_endpoint,tier,share_pct
+https://openalex.org/domains/4,Health Sciences,1405194,awards,Tier 1 (Core Health),64.58
+https://openalex.org/domains/1,Life Sciences,471623,awards,Tier 2 (Convergence Health),21.67
+https://openalex.org/domains/2,Social Sciences,181847,awards,Tier 2 (Convergence Health),8.36
+https://openalex.org/domains/3,Physical Sciences,117401,awards,Tier 2 (Convergence Health),5.4

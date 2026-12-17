@@ -1,0 +1,14 @@
+funder_id,display_name,country_code,works_count,awards_count,has_ror
+https://openalex.org/F4320326056,Alexandria University,EG,4595,23,False
+https://openalex.org/F4320328240,Nelson Mandela University,ZA,2449,10,False
+https://openalex.org/F4320317010,"Department of Science and Innovation, South Africa",ZA,2115,229,False
+https://openalex.org/F4320335893,"Covenant University Centre for Research, Innovation and Discovery",NG,1576,8,False
+https://openalex.org/F4320336389,Division of Research Capacity Development,ZA,1160,20,False
+https://openalex.org/F4320331543,South Valley University,EG,819,0,True
+https://openalex.org/F4320331622,"Department of Forestry, Fisheries and the Environment",ZA,792,6,False
+https://openalex.org/F4320336534,CSIR National Laser Centre,ZA,705,26,False
+https://openalex.org/F4320320694,South Africa Netherlands research Programme on Alternatives in Development,ZA,640,19,False
+https://openalex.org/F4320331544,Aswan University,EG,546,0,True
+https://openalex.org/F4320331773,OCP Group,MA,504,40,False
+https://openalex.org/F4320331352,DSI-NRF Centre of Excellence for Integrated Mineral and Energy Resource Analysis,ZA,493,11,False
+https://openalex.org/F4320331052,Nuclear Materials Authority,EG,427,0,True
