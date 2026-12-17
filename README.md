@@ -1,4 +1,4 @@
-# OpenAlex Global Health Funding Metadata — Exploratory Pilot Audit
+# OpenAlex Global Health Funding Metadata: Exploratory Pilot Audit
 
 **Author:** Randy Asiamah, O.D. (PhD Candidate: Clinical Optometry), University of Cape Coast (UCC), Ghana  
 **ORCID:** [0009-0006-9200-4122](https://orcid.org/0009-0006-9200-4122)  
